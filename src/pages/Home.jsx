@@ -65,8 +65,7 @@ export default function Home({ sets, initialSetId, initialShuffled, onStart }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.15 }}
         >
-          <h2 className="text-xl font-bold text-gold-100">प्रश्न-सेट चुनें</h2>
-          <p className="text-sm text-white/60 mb-3">कुन्थु-कनक धर्म-विज्ञान प्रतियोगिता</p>
+          <h2 className="text-xl font-bold text-gold-100 mb-3">प्रश्न-सेट चुनें</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">{main.map(chip)}</div>
 
           {extra.length > 0 && (
