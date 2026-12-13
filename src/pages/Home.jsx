@@ -15,16 +15,17 @@ const RULES = [
 export default function Home({ sets, initialSetId, initialShuffled, onStart }) {
   const [setId, setSetId] = useState(initialSetId ?? sets[0].setId);
   const [shuffled, setShuffled] = useState(initialShuffled ?? false);
-  const main = sets.filter((s) => !s.partial);
-  const extra = sets.filter((s) => s.partial);
+  const main = sets.filter((s) => !s.partial && !s.group);
+  const chapters = sets.filter((s) => s.group === 'chapter');
+  const extra = sets.filter((s) => s.partial && !s.group);
 
   const chip = (s) => {
     const n = playableQuestions(s).length;
     return (
       <button key={s.setId} className="set-chip" aria-pressed={setId === s.setId} onClick={() => setSetId(s.setId)}>
-        <div className="flex items-baseline justify-between gap-2">
-          <span className="font-extrabold text-gold-300">{s.partial ? s.title.replace('अतिरिक्त ', '') : s.setId}</span>
-          <span className="text-xs text-white/60">{n} प्रश्न</span>
+        <div className="flex flex-wrap items-baseline justify-between gap-x-2">
+          <span className="font-extrabold text-gold-300 whitespace-nowrap">{s.label ?? (s.partial ? s.title.replace('अतिरिक्त ', '') : s.setId)}</span>
+          <span className="text-xs text-white/60 whitespace-nowrap">{n} प्रश्न</span>
         </div>
         <div className="text-xs sm:text-[13px] text-white/80 leading-snug mt-0.5">{s.topic}</div>
       </button>
@@ -67,6 +68,13 @@ export default function Home({ sets, initialSetId, initialShuffled, onStart }) {
         >
           <h2 className="text-xl font-bold text-gold-100 mb-3">प्रश्न-सेट चुनें</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">{main.map(chip)}</div>
+
+          {chapters.length > 0 && (
+            <>
+              <h3 className="mt-5 text-sm font-semibold text-gold-100/90">पुस्तक के अन्य अध्याय</h3>
+              <div className="mt-2 grid grid-cols-2 sm:grid-cols-3 gap-2.5">{chapters.map(chip)}</div>
+            </>
+          )}
 
           {extra.length > 0 && (
             <>

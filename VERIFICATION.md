@@ -29,6 +29,37 @@ Then remove the `review` field, and the `skip` field if there is one.
 | B | 27 | The question ends in what looks like "रसस्तुति". It was read as **रचना**. |
 | C | 24 | *कलह प्रिय…* The answer printed here is 1 (असुर कुमार). A similar question in Set 16 (Q51) has नारद. |
 
+## Chapters added from the 13-Dec-2026 scans
+
+| Set | Source pages | Questions |
+|---|---|---|
+| **सही जवाब चुनिये** | 34–40 | 100. Options and underlined answers are exactly as printed. |
+| **वह कौन थी** | 41–47 | 100 (98 played). |
+| **वह कौन सा स्थान है** | 127–130 + one unnumbered page | 68 (67 played). Q57–59 are not in the scans. |
+
+**Important:** in "वह कौन थी" and "वह कौन सा स्थान है" the book prints only the answer.
+The correct option is always the book's answer. **The two wrong options were added for the quiz**,
+mostly taken from other answers in the same chapter, and chosen so they cannot also be correct.
+Please skim these two chapters once to confirm no wrong option is accidentally right.
+
+Not played until fixed: वह कौन थी Q26 (gives the same answer, "मनोवाहिनी", as Q22 for a different
+daughter) and Q99 (same question as Q70). वह कौन सा स्थान है Q65 (same question as Q19).
+
+Played, but please confirm:
+
+| Set | Q | What to check |
+|---|---|---|
+| सही जवाब | 9 | The underline is unclear. It was read as **आर्यखण्ड**. |
+| सही जवाब | 15 | **कुन्दकुन्द** is underlined; कषायपाहुड is usually credited to आचार्य गुणधर. |
+| सही जवाब | 22 | "मिथ्यात्व" is printed twice. Options taken as क्रोध / आलस्य / मिथ्यात्व. |
+| सही जवाब | 87 | **कालिदास** is underlined; the story is usually told of तुलसीदास. |
+| वह कौन थी | 13, 56 | Read as **प्रियंगुसुंदरी** (printed "प्रियं गुसंदरी") and **कामसेना** (printed "कामरोना"). |
+| वह कौन थी | 16, 81 | Unreadable extra words were left out ("यमराज (आ.क. को)", "इशलया"). |
+| वह कौन थी | 80 | "श्रीप्रभा चन्द्र मालिनी": one name or two? |
+| कौन सा स्थान | 9 | The answer "सीसबा गाय" doesn't read clearly as a place name. |
+| कौन सा स्थान | 50 | Read as **भद्रिलपुर** (printed "भद्रिलपुत्र"). |
+| कौन सा स्थान | 70 | **वैभार पर्वत** is printed; the first sermon is usually placed on विपुलाचल. |
+
 ## Pages without a contest number
 
 Three pages of the PDF are partial, and their contest number does not appear in the scan.
